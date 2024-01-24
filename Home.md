@@ -1,1 +1,1 @@
-Welcome to the zombabusha wiki!
+¡Bienvenidos a la wiki de Zombabusha!
