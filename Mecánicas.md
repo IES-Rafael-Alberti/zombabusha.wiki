@@ -17,8 +17,11 @@ Al llegar al máximo entra en estado...
 RAGE: Durante un minuto va muy rápido, tiene mucha área y va a por ti por directamente (se puede hacer con FSM)
 
 ## Medidor de energía
+
+Baja a intervalos cuando suceden estos eventos:
+
 * (-) Tras caerse
-* (-) Con una broma
+* (-) "Afectada" por una broma
 
 No puede subir
 
@@ -32,15 +35,18 @@ Cuanto más baja, más nervioso estás y menos te puedes ocultar
 Tiene dos grados: normal y DANGER
 
 Va bajando constantemente. 
-* (-) En el escondite. Si pasas mucho tiempo escondido, pierdes sigilo. Si entras en grado danger no puedes poner trampas ni bromas
+* (-) En el escondite. Si pasas mucho tiempo escondido, pierdes sigilo. Si entras en grado Danger no puedes poner trampas ni bromas
 * (-) Si ves a la madre caer y te ríes
 * (-) Al dejar una broma
 * (+) Al colocar una trampa
 * (+) Cuando no estás en área por un tiempo
 
 ## Medidor de energía
+
+Baja a intervalos cuando suceden estos eventos:
+
 * (-) Tras caerse
-* (-) Si pasa mucho tiempo en un escondite
+* (-) Si pasa mucho tiempo en un escondite y entra en Danger
 
 No puede subir
 
