@@ -1,7 +1,7 @@
 # Madre
 
-## Medidor de peligrosidad
-Cuánto de peligrosa es. Cuanto más peligrosa más fácil te detecta, más rápido va y más área tiene.
+## Medidor de furia
+Cuánto de furiosa / peligrosa es. Cuanto más peligrosa más fácil te detecta, más rápido va y más área tiene.
 
 Va subiendo constantemente
 * (+) Si pasa tiempo sin encontrarte
@@ -29,7 +29,7 @@ Si llega a 0 el jugador gana, se reconcilian
 
 # Hijo
 
-## Medidor de sigilo
+## Medidor de calma
 Cuanto más baja, más nervioso estás y menos te puedes ocultar
 
 Tiene dos grados: normal y DANGER
