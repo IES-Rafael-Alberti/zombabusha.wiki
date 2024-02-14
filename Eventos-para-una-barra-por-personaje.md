@@ -14,8 +14,8 @@ Valores iniciales: E=50 V=1 A=1
 
 # Hijo
 Valores iniciales: E=100 V=1 A=1
-* PUTPRANK E-5 (30 seg)
-* PUTTRAP E-5 (30 seg)
+* PUTPRANK E-5 (30 seg) Con el esfuerzo de colocarlas aumentan los nervios y pierde energía
+* PUTTRAP E-10 (30 seg) Con el esfuerzo de colocarlas aumentan los nervios y pierde energía
 * FALL E-10 V=0 A=2 (10 seg) hace ruido y es más detectable
 * HIDE A=0 cuando pasa escondido 30 segundos empieza a bajar E-1 por segundo
 * MOMFALL E-10 A=2 Escucha a la madre caerse y se ríe, hace ruido y es más detectable
