@@ -7,7 +7,7 @@ Valores iniciales: E=50 V=1 A=1
 * PRANK E-20 V=0 A=0 (10 seg) Se ríe y se apacigua
 * FALL E+10 V=0 A=0 (30 seg) Sube la energía porque se enfurece al caer, pero te permite resguardarte ya que pasa medio minuto en el suelo
 * COOK E-5 V=0 A=0.5 (20 seg) Atiende la cocina y baja el rango de vigilancia
-* WC E-15 V=0 A=0.5 (20 seg) Come un cerebro en mal estado, va al baño y baja el rango de vigilancia
+* WC E-15 V=0 A=0.25 (20 seg) Come un cerebro en mal estado, va al baño y baja el rango de vigilancia
 * INAREA V=2 Cuando el hijo está en el área -los colliders de ambos se tocan- se duplica su velocidad, dura hasta que el Hijo sale del área
 * NOTINAREA E+5 por cada minuto que pasa (como no lo encuentra sube la furia)
 * RAGE V=3 A=2 durante un minuto, luego V=1 A=1 (estado normal)
